@@ -1,0 +1,10 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+statsmodels
+pdpbox
+pygam
+dice_ml
+ipython
+seaborn
