@@ -170,12 +170,10 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
-*.zip
+.venv/
+*.csv
 Data/
-*.csv
-*.zip
-*.csv
-*.zip
-*.csv
-*.zip
-*.csv
+lib/
+.ipynb_checkpoints/
+
+
