@@ -116,6 +116,7 @@ By acknowledging these methods and comparing them with SHAP-based insights, I ho
 
 *These additional techniques will be explored further in the optional assignments (6 and 7) to build on the current analysis and ensure a comprehensive evaluation of model performance and bias.*
 
+---
 ## 🙏 Acknowledgments
 
 This project was created as part of **CS5891 – Responsible AI** at Vanderbilt University.
