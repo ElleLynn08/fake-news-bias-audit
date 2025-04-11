@@ -102,6 +102,19 @@ This assignment helped me see that model predictions don’t just reflect accura
 This was one of the most meaningful technical assignments I’ve completed. It gave me room to experiment, analyze deeply, and build a project that connected data science with ethical impact — and confirmed that this is the kind of work I want to keep doing.
 
 ---
+## 📝 Additional Notes on Assignment Requirements
+
+While Partial Dependence Plots (PDP) and Information Value (IV) are commonly used to assess feature impact in classification tasks, this project leverages **SHAP (SHapley Additive Explanations)** as a more interpretability-focused, model-agnostic alternative. SHAP’s visualizations (beeswarm and waterfall) offer detailed insights into both structured topic features and TF-IDF word-level importance.
+
+In future iterations, I plan to:
+- **Explore PDP or IV** for a more traditional view of feature influence and calibration.
+- **Integrate Generalized Additive Models (GAMs)** to capture non-linear trends in fake news classification, complementing the approach used in the provided `XAI_Prototype_Final.ipynb`.
+- **Perform split-quantile plots** (default/error analysis) to evaluate model calibration and highlight predictive performance across different probability ranges.
+- **Apply counterfactual analysis** to further investigate fairness, by modifying specific feature values (e.g., topic or tone indicators) and assessing changes in model predictions.
+
+By acknowledging these methods and comparing them with SHAP-based insights, I hope to strengthen the model’s interpretability, reliability, and fairness—key principles of responsible AI.
+
+*These additional techniques will be explored further in the optional assignments (6 and 7) to build on the current analysis and ensure a comprehensive evaluation of model performance and bias.*
 
 ## 🙏 Acknowledgments
 
